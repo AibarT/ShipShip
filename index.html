@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ШипШип</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-card">
+    <h1>Альфачи-Жертвы</h1>
+
+    <section class="predator-section">
+      <label class="field">
+        <span>Имя альфача
+        </span>
+        <input id="predatorInput" type="text" placeholder="Введите имя и нажмите Enter">
+      </label>
+      <div class="status-row">
+        <p id="predatorStatus" class="status">Введите имя и нажмите Enter</p>
+        <button id="resetPredator" class="ghost-btn hidden" type="button">Сбросить</button>
+      </div>
+    </section>
+
+    <section id="victimSection" class="panel collapsed">
+      <label class="field">
+        <span>Жертва</span>
+        <input id="victimInput" type="text" placeholder="Введите имя жертвы">
+      </label>
+      <p class="hint">Нажмите Enter, чтобы добавить в список.</p>
+    </section>
+
+    <ul id="victimList" class="victim-list"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
